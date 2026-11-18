@@ -44,3 +44,4 @@ A tananyag nagy része lokálisan, költség nélkül gyakorolható. Azure-erőf
 - GitHub Actions: https://docs.github.com/en/actions/get-started/quickstart
 - Podman: https://docs.podman.io/
 - Azure költségek: https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-charges-free-account
+Elso Git gyakorlat sikeresen teljesitve.

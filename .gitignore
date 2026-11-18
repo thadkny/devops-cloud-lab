@@ -1,0 +1,16 @@
+# Személyes és titkos adatok
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.tfstate
+*.tfstate.*
+.terraform/
+__pycache__/
+.venv/
+.vscode/settings.json
+*.log
+.DS_Store
