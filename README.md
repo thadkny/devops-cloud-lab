@@ -46,3 +46,15 @@ A tananyag nagy része lokálisan, költség nélkül gyakorolható. Azure-erőf
 - Azure költségek: https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-charges-free-account
 Elso Git gyakorlat sikeresen teljesitve.
 A projekt Linux rendszerfigyelo scripteket tartalmaz.
+
+## Learning progress
+
+This repository documents my hands-on DevOps and
+Microsoft Azure Cloud Engineering learning journey.
+
+Current focus: GitHub Actions and CI/CD.
+
+See [PROGRESS.md](PROGRESS.md) for completed lessons,
+practical exercises, knowledge gaps and next steps.
+
+See [ROADMAP.md](ROADMAP.md) for upcoming topics.
