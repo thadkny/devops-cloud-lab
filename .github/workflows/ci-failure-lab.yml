@@ -1,0 +1,19 @@
+name: CI failure lab
+on:
+  push:
+    branches:
+      - feature/ci-failure-demo
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Validate bash syntax
+        run: bash -n scripts/ci-demo.sh
