@@ -4,3 +4,4 @@ if true; then
     echo "CI test started"
 
 # Hianyzik a fi
+fi
