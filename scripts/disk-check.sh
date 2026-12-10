@@ -1,3 +1,3 @@
 #!/bin/bash
 echo "disk usage"
-df -h /
+#df -h /
